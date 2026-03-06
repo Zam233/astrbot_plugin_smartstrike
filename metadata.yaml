@@ -4,7 +4,6 @@ description: Astrbot智能打击插件，仿照职专传媒红客制作
 author: 扎姆
 logo: logo.png
 display_name: 智能打击
+repo：https://github.com/Zam233/astrbot_plugin_smartstrike
 support_platforms:
   - aiocqhttp
-
-astrbot_version: ">=4.0.0"
