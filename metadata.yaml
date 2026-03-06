@@ -1,9 +1,10 @@
 name: astrbot_plugin_smartstrike
-version: 1.1.0
-description: 管理员指令，分析过往 50 条聊天记录并生成报告，支持自动惩罚。
-author: SqridmusZam
+version: 1.0.0
+description: Astrbot智能打击插件，仿照职专传媒红客制作
+author: 扎姆
 logo: logo.png
 display_name: 智能打击
 support_platforms:
   - aiocqhttp
+
 astrbot_version: ">=4.0.0"
