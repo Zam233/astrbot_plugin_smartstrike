@@ -1,0 +1,30 @@
+{
+    "enable_punishment": {
+        "description": "启用自动惩罚（撤回/禁言）",
+        "type": "bool",
+        "default": false,
+        "hint": "开启后，智能打击将尝试撤回违规消息并禁言用户。仅限 aiocqhttp 平台。"
+    },
+    "ban_duration": {
+        "description": "禁言时长（秒）",
+        "type": "int",
+        "default": 60,
+        "hint": "当启用惩罚时，对违规用户的禁言持续时间。"
+    },
+    "enable_summary": {
+        "description": "启用聊天内容总结",
+        "type": "bool",
+        "default": true,
+        "hint": "开启后，分析报告将包含按用户区分的聊天内容总结。"
+    },
+    "whitelist": {
+        "description": "白名单用户 ID 列表",
+        "type": "list",
+        "default": [],
+        "hint": "在此列表中的用户不会被智能打击惩罚。可填写多个用户 ID，每个 ID 占一行。",
+        "items": {
+            "type": "string",
+            "description": "用户 ID"
+        }
+    }
+}
